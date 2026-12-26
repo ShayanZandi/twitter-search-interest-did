@@ -1,0 +1,7 @@
+comparison,estimate,std_error,p_value
+All five comparison platforms,-14.545,2.961,0.0
+Without Facebook,-23.87,2.924,0.0
+Without Instagram,-15.241,3.442,0.0
+Without LinkedIn,-10.763,3.188,0.001
+Without TikTok,-3.813,3.005,0.205
+Without YouTube,-19.039,3.142,0.0
